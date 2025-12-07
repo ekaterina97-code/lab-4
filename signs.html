@@ -1,0 +1,456 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дорожные знаки</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+    <style>
+        .tooltip { position: relative; }
+        .tooltip .ui-tooltip { position: absolute; background-color: #fff; border: 1px solid #ddd; padding: 5px; z-index: 1; }
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { text-align: center; color: #333; }
+        p { text-align: center; margin: 20px 0; }
+        img { width: 80px; height: 80px; margin: 10px; border: 2px solid #ddd; border-radius: 5px; cursor: pointer; }
+        img:hover { border-color: #007bff; }
+    </style>
+</head>
+<body>
+    <h1>Дорожные знаки</h1>
+    
+    <p>
+        <img src="img/signs/1_1.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.1 Железнодорожный переезд со шлагбаумом" alt="1.1">
+        <img src="img/signs/1_2.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.2 Железнодорожный переезд без шлагбаума" alt="1.2">
+        <img src="img/signs/1_3_1.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.3.1 Однопутная железная дорога" alt="1.3.1">
+        <img src="img/signs/1_3_2.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.3.2 Многопутная железная дорога" alt="1.3.2">
+        <img src="img/signs/1_4_1.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.4.1 Приближение к железнодорожному переезду" alt="1.4.1">
+    </p>
+    <p>
+        <img src="img/signs/1_4_2.gif" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.4.2 Приближение к железнодорожному переезду" alt="1.4.2">
+        <img src="img/signs/1_4_3.gif" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.4.3 Приближение к железнодорожному переезду" alt="1.4.3">
+        <img src="img/signs/1_4_4.gif" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.4.4 Приближение к железнодорожному переезду" alt="1.4.4">
+        <img src="img/signs/1_4_5.gif" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.4.5 Приближение к железнодорожному переезду" alt="1.4.5">
+        <img src="img/signs/1_4_6.gif" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.4.6 Приближение к железнодорожному переезду" alt="1.4.6">
+    </p>
+    <p>
+        <img src="img/signs/1_5.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.5 Пересечение с трамвайной линией" alt="1.5">
+        <img src="img/signs/1_6.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.6 Пересечение равнозначных дорог" alt="1.6">
+        <img src="img/signs/1_7.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.7 Пересечение с круговым движением" alt="1.7">
+        <img src="img/signs/1_8.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.8 Светофорное регулирование" alt="1.8">
+        <img src="img/signs/1_9.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.9 Разводной мост" alt="1.9">
+    </p>
+    <p>
+        <img src="img/signs/1_10.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.10 Выезд на набережную" alt="1.10">
+        <img src="img/signs/1_11_1.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.11.1 Опасный поворот направо" alt="1.11.1">
+        <img src="img/signs/1_11_2.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.11.2 Опасный поворот налево" alt="1.11.2">
+        <img src="img/signs/1_12_1.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.12.1 Опасные повороты направо" alt="1.12.1">
+        <img src="img/signs/1_12_2.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.12.2 Опасные повороты налево" alt="1.12.2">
+    </p>
+    <p>
+        <img src="img/signs/1_13.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.13 Крутой спуск" alt="1.13">
+        <img src="img/signs/1_14.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.14 Крутой подъем" alt="1.14">
+        <img src="img/signs/1_15.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.15 Скользкая дорога" alt="1.15">
+        <img src="img/signs/1_16.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.16 Неровная дорога" alt="1.16">
+        <img src="img/signs/1_17.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.17 Искусственная неровность" alt="1.17">
+    </p>
+    <p>
+        <img src="img/signs/1_18.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.18 Выброс гравия" alt="1.18">
+        <img src="img/signs/1_19.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.19 Опасная обочина" alt="1.19">
+        <img src="img/signs/1_20_1.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.20.1 Сужение дороги справа" alt="1.20.1">
+        <img src="img/signs/1_20_2.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.20.2 Сужение дороги слева" alt="1.20.2">
+        <img src="img/signs/1_20_3.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.20.3 Сужение дороги с обеих сторон" alt="1.20.3">
+    </p>
+    <p>
+        <img src="img/signs/1_21.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.21 Двустороннее движение" alt="1.21">
+        <img src="img/signs/1_22.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.22 Пешеходный переход" alt="1.22">
+        <img src="img/signs/1_23.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.23 Дети" alt="1.23">
+        <img src="img/signs/1_24.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.24 Пересечение с велосипедной дорожкой" alt="1.24">
+        <img src="img/signs/1_25.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.25 Дорожные работы" alt="1.25">
+    </p>
+    <p>
+        <img src="img/signs/1_26.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.26 Перегон скота" alt="1.26">
+        <img src="img/signs/1_27.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.27 Дикие животные" alt="1.27">
+        <img src="img/signs/1_28.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.28 Падение камней" alt="1.28">
+        <img src="img/signs/1_29.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.29 Боковой ветер" alt="1.29">
+        <img src="img/signs/1_30.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.30 Низколетящие самолеты" alt="1.30">
+    </p>
+    <p>
+        <img src="img/signs/1_31.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.31 Тоннель" alt="1.31">
+        <img src="img/signs/1_32.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.32 Затор" alt="1.32">
+        <img src="img/signs/1_33.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.33 Прочие опасности" alt="1.33">
+        <img src="img/signs/1_34_1.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.34.1 Направление поворота направо" alt="1.34.1">
+        <img src="img/signs/1_34_2.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.34.2 Направление поворота налево" alt="1.34.2">
+    </p>
+    <p>
+        <img src="img/signs/1_34_3.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.34.3 Направление поворота" alt="1.34.3">
+        <img src="img/signs/1_35.svg" class="tooltip" data-hint="<b>Предупреждающие знаки</b><br>1.35 Участок перекрестка" alt="1.35">
+        <img src="img/signs/2_1.svg" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.1 Главная дорога" alt="2.1">
+        <img src="img/signs/2_2.svg" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.2 Конец главной дороги" alt="2.2">
+        <img src="img/signs/2_3_1.svg" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.3.1 Пересечение с второстепенной дорогой" alt="2.3.1">
+    </p>
+    <p>
+        <img src="img/signs/2_3_2.gif" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.3.2 Примыкание второстепенной дороги справа" alt="2.3.2">
+        <img src="img/signs/2_3_3.gif" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.3.3 Примыкание второстепенной дороги слева" alt="2.3.3">
+        <img src="img/signs/2_3_4.gif" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.3.4 Примыкание второстепенной дороги справа" alt="2.3.4">
+        <img src="img/signs/2_3_5.gif" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.3.5 Примыкание второстепенной дороги слева" alt="2.3.5">
+        <img src="img/signs/2_3_6.gif" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.3.6 Примыкание второстепенной дороги справа" alt="2.3.6">
+    </p>
+    <p>
+        <img src="img/signs/2_3_7.gif" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.3.7 Примыкание второстепенной дороги слева" alt="2.3.7">
+        <img src="img/signs/2_4.svg" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.4 Уступите дорогу" alt="2.4">
+        <img src="img/signs/2_5.svg" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.5 Движение без остановки запрещено" alt="2.5">
+        <img src="img/signs/2_6.svg" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.6 Преимущество встречного движения" alt="2.6">
+        <img src="img/signs/2_7.svg" class="tooltip" data-hint="<b>Знаки приоритета</b><br>2.7 Преимущество перед встречным движением" alt="2.7">
+    </p>
+    <p>
+        <img src="img/signs/3_1.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.1 Въезд запрещен" alt="3.1">
+        <img src="img/signs/3_2.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.2 Движение запрещено" alt="3.2">
+        <img src="img/signs/3_3.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.3 Движение механических транспортных средств запрещено" alt="3.3">
+        <img src="img/signs/3_4.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.4 Движение грузовых автомобилей запрещено" alt="3.4">
+        <img src="img/signs/3_5.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.5 Движение мотоциклов запрещено" alt="3.5">
+    </p>
+    <p>
+        <img src="img/signs/3_6.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.6 Движение тракторов запрещено" alt="3.6">
+        <img src="img/signs/3_7.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.7 Движение с прицепом запрещено" alt="3.7">
+        <img src="img/signs/3_8.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.8 Движение гужевых повозок запрещено" alt="3.8">
+        <img src="img/signs/3_9.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.9 Движение на велосипедах запрещено" alt="3.9">
+        <img src="img/signs/3_10.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.10 Движение пешеходов запрещено" alt="3.10">
+    </p>
+    <p>
+        <img src="img/signs/3_11.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.11 Ограничение массы" alt="3.11">
+        <img src="img/signs/3_12.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.12 Ограничение массы, приходящейся на ось" alt="3.12">
+        <img src="img/signs/3_13.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.13 Ограничение высоты" alt="3.13">
+        <img src="img/signs/3_14.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.14 Ограничение ширины" alt="3.14">
+        <img src="img/signs/3_15.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.15 Ограничение длины" alt="3.15">
+    </p>
+    <p>
+        <img src="img/signs/3_16.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.16 Ограничение минимальной дистанции" alt="3.16">
+        <img src="img/signs/3_17_1.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.17.1 Таможня" alt="3.17.1">
+        <img src="img/signs/3_17_2.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.17.2 Опасность" alt="3.17.2">
+        <img src="img/signs/3_17_3.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.17.3 Контроль" alt="3.17.3">
+        <img src="img/signs/3_18_1.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.18.1 Поворот направо запрещен" alt="3.18.1">
+    </p>
+    <p>
+        <img src="img/signs/3_18_2.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.18.2 Поворот налево запрещен" alt="3.18.2">
+        <img src="img/signs/3_19.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.19 Разворот запрещен" alt="3.19">
+        <img src="img/signs/3_20.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.20 Обгон запрещен" alt="3.20">
+        <img src="img/signs/3_21.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.21 Конец зоны запрещения обгона" alt="3.21">
+        <img src="img/signs/3_22.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.22 Обгон грузовым автомобилям запрещен" alt="3.22">
+    </p>
+    <p>
+        <img src="img/signs/3_23.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.23 Конец зоны запрещения обгона грузовым автомобилям" alt="3.23">
+        <img src="img/signs/3_24.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.24 Ограничение максимальной скорости" alt="3.24">
+        <img src="img/signs/3_25.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.25 Конец зоны ограничения максимальной скорости" alt="3.25">
+        <img src="img/signs/3_26.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.26 Подача звукового сигнала запрещена" alt="3.26">
+        <img src="img/signs/3_27.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.27 Остановка запрещена" alt="3.27">
+    </p>
+    <p>
+        <img src="img/signs/3_28.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.28 Стоянка запрещена" alt="3.28">
+        <img src="img/signs/3_29.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.29 Стоянка запрещена по нечетным числам месяца" alt="3.29">
+        <img src="img/signs/3_30.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.30 Стоянка запрещена по четным числам месяца" alt="3.30">
+        <img src="img/signs/3_31.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.31 Конец зоны всех ограничений" alt="3.31">
+        <img src="img/signs/3_32.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.32 Движение транспортных средств с опасными грузами запрещено" alt="3.32">
+    </p>
+    <p>
+        <img src="img/signs/3_33.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.33 Движение транспортных средств с взрывчатыми грузами запрещено" alt="3.33">
+        <img src="img/signs/3_34.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.34 Движение автобусов запрещено" alt="3.34">
+        <img src="img/signs/3_35.svg" class="tooltip" data-hint="<b>Запрещающие знаки</b><br>3.35 Кроме инвалидов" alt="3.35">
+        <img src="img/signs/4.5.2.jpg" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.5.2 Велосипедная дорожка" alt="4.5.2">
+        <img src="img/signs/4.5.3.jpg" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.5.3 Конец велосипедной дорожки" alt="4.5.3">
+    </p>
+    <p>
+        <img src="img/signs/4.5.4.jpg" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.5.4 Велосипедная дорожка" alt="4.5.4">
+        <img src="img/signs/4.5.5.jpg" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.5.5 Велосипедная дорожка" alt="4.5.5">
+        <img src="img/signs/4.5.6.jpg" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.5.6 Конец велосипедной дорожки" alt="4.5.6">
+        <img src="img/signs/4.5.7.jpg" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.5.7 Конец велосипедной дорожки" alt="4.5.7">
+        <img src="img/signs/4_1_1.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.1.1 Движение прямо" alt="4.1.1">
+    </p>
+    <p>
+        <img src="img/signs/4_1_2.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.1.2 Движение направо" alt="4.1.2">
+        <img src="img/signs/4_1_3.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.1.3 Движение налево" alt="4.1.3">
+        <img src="img/signs/4_1_4.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.1.4 Движение прямо или направо" alt="4.1.4">
+        <img src="img/signs/4_1_5.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.1.5 Движение прямо или налево" alt="4.1.5">
+        <img src="img/signs/4_1_6.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.1.6 Движение направо или налево" alt="4.1.6">
+    </p>
+    <p>
+        <img src="img/signs/4_2_1.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.2.1 Объезд препятствия справа" alt="4.2.1">
+        <img src="img/signs/4_2_2.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.2.2 Объезд препятствия слева" alt="4.2.2">
+        <img src="img/signs/4_2_3.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.2.3 Объезд препятствия справа или слева" alt="4.2.3">
+        <img src="img/signs/4_3.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.3 Круговое движение" alt="4.3">
+        <img src="img/signs/4_4.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.4 Велосипедная дорожка" alt="4.4">
+    </p>
+    <p>
+        <img src="img/signs/4_5_1.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.5.1 Пешеходная дорожка" alt="4.5.1">
+        <img src="img/signs/4_6.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.6 Ограничение минимальной скорости" alt="4.6">
+        <img src="img/signs/4_7.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.7 Конец зоны ограничения минимальной скорости" alt="4.7">
+        <img src="img/signs/4_8_1.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.8.1 Направление движения транспортных средств с опасными грузами" alt="4.8.1">
+        <img src="img/signs/4_8_2.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.8.2 Направление движения транспортных средств с опасными грузами" alt="4.8.2">
+    </p>
+    <p>
+        <img src="img/signs/4_8_3.gif" class="tooltip" data-hint="<b>Предписывающие знаки</b><br>4.8.3 Направление движения транспортных средств с опасными грузами" alt="4.8.3">
+        <img src="img/signs/5.11.1.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.11.1 Место для разворота" alt="5.11.1">
+        <img src="img/signs/5.11.2.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.11.2 Зона для разворота" alt="5.11.2">
+        <img src="img/signs/5.12.1.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.12.1 Остановка" alt="5.12.1">
+        <img src="img/signs/5.12.2.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.12.2 Место остановки автобуса" alt="5.12.2">
+    </p>
+    <p>
+        <img src="img/signs/5.13.1.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.13.1 Выезд на дорогу с полосой для маршрутных транспортных средств" alt="5.13.1">
+        <img src="img/signs/5.13.2.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.13.2 Выезд на дорогу с полосой для маршрутных транспортных средств" alt="5.13.2">
+        <img src="img/signs/5.13.3.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.13.3 Выезд на дорогу с полосой для велосипедистов" alt="5.13.3">
+        <img src="img/signs/5.13.4.jpg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.13.4 Выезд на дорогу с полосой для велосипедистов" alt="5.13.4">
+        <img src="img/signs/5_1.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.1 Автомагистраль" alt="5.1">
+    </p>
+    <p>
+        <img src="img/signs/5_2.svg" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.2 Конец автомагистрали" alt="5.2">
+        <img src="img/signs/5_3.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.3 Дорога для автомобилей" alt="5.3">
+        <img src="img/signs/5_4.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.4 Конец дороги для автомобилей" alt="5.4">
+        <img src="img/signs/5_5.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.5 Дорога с односторонним движением" alt="5.5">
+        <img src="img/signs/5_6.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.6 Конец дороги с односторонним движением" alt="5.6">
+    </p>
+    <p>
+        <img src="img/signs/5_7_1.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.7.1 Выезд на дорогу с односторонним движением" alt="5.7.1">
+        <img src="img/signs/5_7_2.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.7.2 Выезд на дорогу с односторонним движением" alt="5.7.2">
+        <img src="img/signs/5_8.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.8 Реверсивное движение" alt="5.8">
+        <img src="img/signs/5_9.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.9 Конец реверсивного движения" alt="5.9">
+        <img src="img/signs/5_10.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.10 Выезд на дорогу с реверсивным движением" alt="5.10">
+    </p>
+    <p>
+        <img src="img/signs/5_14.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.14 Полоса для маршрутных транспортных средств" alt="5.14">
+        <img src="img/signs/5_15_1.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.1 Направления движения по полосам" alt="5.15.1">
+        <img src="img/signs/5_15_2.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.2 Направления движения по полосе" alt="5.15.2">
+        <img src="img/signs/5_15_3.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.3 Начало полосы" alt="5.15.3">
+        <img src="img/signs/5_15_4.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.4 Начало полосы" alt="5.15.4">
+    </p>
+    <p>
+        <img src="img/signs/5_15_5.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.5 Конец полосы" alt="5.15.5">
+        <img src="img/signs/5_15_6.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.6 Конец полосы" alt="5.15.6">
+        <img src="img/signs/5_15_7.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.7 Направление движения по полосам" alt="5.15.7">
+        <img src="img/signs/5_15_8.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.15.8 Число полос" alt="5.15.8">
+        <img src="img/signs/5_16.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.16 Место остановки автобуса и троллейбуса" alt="5.16">
+    </p>
+    <p>
+        <img src="img/signs/5_17.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.17 Место остановки трамвая" alt="5.17">
+        <img src="img/signs/5_18.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.18 Место стоянки легковых такси" alt="5.18">
+        <img src="img/signs/5_19_1.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.19.1 Пешеходный переход" alt="5.19.1">
+        <img src="img/signs/5_19_2.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.19.2 Пешеходный переход" alt="5.19.2">
+        <img src="img/signs/5_20.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.20 Искусственная неровность" alt="5.20">
+    </p>
+    <p>
+        <img src="img/signs/5_21.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.21 Жилая зона" alt="5.21">
+        <img src="img/signs/5_22.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.22 Конец жилой зоны" alt="5.22">
+        <img src="img/signs/5_23_1.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.23.1 Начало населенного пункта" alt="5.23.1">
+        <img src="img/signs/5_23_2.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.23.2 Конец населенного пункта" alt="5.23.2">
+        <img src="img/signs/5_24_1.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.24.1 Начало населенного пункта" alt="5.24.1">
+    </p>
+    <p>
+        <img src="img/signs/5_24_2.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.24.2 Конец населенного пункта" alt="5.24.2">
+        <img src="img/signs/5_25.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.25 Начало населенного пункта" alt="5.25">
+        <img src="img/signs/5_26.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.26 Конец населенного пункта" alt="5.26">
+        <img src="img/signs/5_27.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.27 Зона с ограничением стоянки" alt="5.27">
+        <img src="img/signs/5_28.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.28 Конец зоны с ограничением стоянки" alt="5.28">
+    </p>
+    <p>
+        <img src="img/signs/5_29.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.29 Зона регулируемой стоянки" alt="5.29">
+        <img src="img/signs/5_30.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.30 Конец зоны регулируемой стоянки" alt="5.30">
+        <img src="img/signs/5_31.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.31 Зона с ограничением максимальной скорости" alt="5.31">
+        <img src="img/signs/5_32.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.32 Конец зоны с ограничением максимальной скорости" alt="5.32">
+        <img src="img/signs/5_33.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.33 Пешеходная зона" alt="5.33">
+    </p>
+    <p>
+        <img src="img/signs/5_34.gif" class="tooltip" data-hint="<b>Знаки особых предписаний</b><br>5.34 Конец пешеходной зоны" alt="5.34">
+        <img src="img/signs/6.20.1.jpg" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.20.1 Аварийный выход" alt="6.20.1">
+        <img src="img/signs/6.20.2.jpg" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.20.2 Аварийный выход" alt="6.20.2">
+        <img src="img/signs/6.21.1.jpg" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.21.1 Направление движения к аварийному выходу" alt="6.21.1">
+        <img src="img/signs/6.21.2.jpg" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.21.2 Направление движения к аварийному выходу" alt="6.21.2">
+    </p>
+    <p>
+        <img src="img/signs/6.22.jpg" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.22 Фотовидеофиксация" alt="6.22">
+        <img src="img/signs/6_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.1 Общие ограничения максимальной скорости" alt="6.1">
+        <img src="img/signs/6_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.2 Рекомендуемая скорость" alt="6.2">
+        <img src="img/signs/6_3_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.3.1 Место для разворота" alt="6.3.1">
+        <img src="img/signs/6_3_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.3.2 Зона для разворота" alt="6.3.2">
+    </p>
+    <p>
+        <img src="img/signs/6_4.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.4 Парковка" alt="6.4">
+        <img src="img/signs/6_5.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.5 Полоса аварийной остановки" alt="6.5">
+        <img src="img/signs/6_6.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.6 Подземный пешеходный переход" alt="6.6">
+        <img src="img/signs/6_7.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.7 Надземный пешеходный переход" alt="6.7">
+        <img src="img/signs/6_8_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.8.1 Тупик" alt="6.8.1">
+    </p>
+    <p>
+        <img src="img/signs/6_8_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.8.2 Тупик" alt="6.8.2">
+        <img src="img/signs/6_8_3.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.8.3 Тупик" alt="6.8.3">
+        <img src="img/signs/6_9_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.9.1 Предварительный указатель направлений" alt="6.9.1">
+        <img src="img/signs/6_9_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.9.2 Предварительный указатель направления" alt="6.9.2">
+        <img src="img/signs/6_9_3.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.9.3 Схема движения" alt="6.9.3">
+    </p>
+    <p>
+        <img src="img/signs/6_10_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.10.1 Указатель направлений" alt="6.10.1">
+        <img src="img/signs/6_10_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.10.2 Указатель направления" alt="6.10.2">
+        <img src="img/signs/6_11.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.11 Наименование объекта" alt="6.11">
+        <img src="img/signs/6_12.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.12 Указатель расстояний" alt="6.12">
+        <img src="img/signs/6_13.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.13 Километровый знак" alt="6.13">
+    </p>
+    <p>
+        <img src="img/signs/6_14_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.14.1 Номер маршрута" alt="6.14.1">
+        <img src="img/signs/6_14_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.14.2 Номер маршрута" alt="6.14.2">
+        <img src="img/signs/6_15_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.15.1 Направление движения для грузовых автомобилей" alt="6.15.1">
+        <img src="img/signs/6_15_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.15.2 Направление движения для грузовых автомобилей" alt="6.15.2">
+        <img src="img/signs/6_15_3.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.15.3 Направление движения для грузовых автомобилей" alt="6.15.3">
+    </p>
+    <p>
+        <img src="img/signs/6_16.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.16 Стоп-линия" alt="6.16">
+        <img src="img/signs/6_17.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.17 Схема объезда" alt="6.17">
+        <img src="img/signs/6_18_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.18.1 Направление объезда" alt="6.18.1">
+        <img src="img/signs/6_18_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.18.2 Направление объезда" alt="6.18.2">
+        <img src="img/signs/6_18_3.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.18.3 Направление объезда" alt="6.18.3">
+    </p>
+    <p>
+        <img src="img/signs/6_19_1.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.19.1 Предварительный указатель перестроения на другую проезжую часть" alt="6.19.1">
+        <img src="img/signs/6_19_2.gif" class="tooltip" data-hint="<b>Информационные знаки</b><br>6.19.2 Предварительный указатель перестроения на другую проезжую часть" alt="6.19.2">
+        <img src="img/signs/7.19.jpg" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.19 Телефон экстренной связи" alt="7.19">
+        <img src="img/signs/7.20.jpg" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.20 Огнетушитель" alt="7.20">
+        <img src="img/signs/7_1.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.1 Пункт медицинской помощи" alt="7.1">
+    </p>
+    <p>
+        <img src="img/signs/7_2.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.2 Больница" alt="7.2">
+        <img src="img/signs/7_3.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.3 Автозаправочная станция" alt="7.3">
+        <img src="img/signs/7_4.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.4 Техническое обслуживание автомобилей" alt="7.4">
+        <img src="img/signs/7_5.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.5 Мойка автомобилей" alt="7.5">
+        <img src="img/signs/7_6.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.6 Телефон" alt="7.6">
+    </p>
+    <p>
+        <img src="img/signs/7_7.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.7 Пункт питания" alt="7.7">
+        <img src="img/signs/7_8.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.8 Питьевая вода" alt="7.8">
+        <img src="img/signs/7_9.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.9 Гостиница или мотель" alt="7.9">
+        <img src="img/signs/7_10.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.10 Кемпинг" alt="7.10">
+        <img src="img/signs/7_11.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.11 Место отдыха" alt="7.11">
+    </p>
+    <p>
+        <img src="img/signs/7_12.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.12 Пост дорожно-патрульной службы" alt="7.12">
+        <img src="img/signs/7_13.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.13 Полиция" alt="7.13">
+        <img src="img/signs/7_14.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.14 Пункт контроля международных автомобильных перевозок" alt="7.14">
+        <img src="img/signs/7_15.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.15 Зона приема радиостанции" alt="7.15">
+        <img src="img/signs/7_16.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.16 Зона радиосвязи с аварийными службами" alt="7.16">
+    </p>
+    <p>
+        <img src="img/signs/7_17.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.17 Бассейн или пляж" alt="7.17">
+        <img src="img/signs/7_18.gif" class="tooltip" data-hint="<b>Знаки сервиса</b><br>7.18 Туалет" alt="7.18">
+        <img src="img/signs/8.4.9.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.9 Кроме вида транспортного средства" alt="8.4.9">
+        <img src="img/signs/8.4.10.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.10 Кроме вида транспортного средства" alt="8.4.10">
+        <img src="img/signs/8.4.11.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.11 Кроме вида транспортного средства" alt="8.4.11">
+    </p>
+    <p>
+        <img src="img/signs/8.4.12.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.12 Кроме вида транспортного средства" alt="8.4.12">
+        <img src="img/signs/8.4.13.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.13 Кроме вида транспортного средства" alt="8.4.13">
+        <img src="img/signs/8.4.14.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.14 Кроме вида транспортного средства" alt="8.4.14">
+        <img src="img/signs/8.9.1.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.9.1 Стоянка только для владельцев парковочных разрешений" alt="8.9.1">
+        <img src="img/signs/8.23.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.23 Фотовидеофиксация" alt="8.23">
+    </p>
+    <p>
+        <img src="img/signs/8.24.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.24 Работает эвакуатор" alt="8.24">
+        <img src="img/signs/8.25.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.25 Экологический класс транспортного средства" alt="8.25">
+        <img src="img/signs/8.25d.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.25 Экологический класс транспортного средства" alt="8.25d">
+        <img src="img/signs/8.26.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.26 Зарядка электромобилей" alt="8.26">
+        <img src="img/signs/8.26d.jpg" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.26 Зарядка электромобилей" alt="8.26d">
+    </p>
+    <p>
+        <img src="img/signs/8_1_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.1.1 Расстояние до объекта" alt="8.1.1">
+        <img src="img/signs/8_1_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.1.2 Расстояние до объекта" alt="8.1.2">
+        <img src="img/signs/8_1_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.1.3 Расстояние до объекта" alt="8.1.3">
+        <img src="img/signs/8_1_4.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.1.4 Расстояние до объекта" alt="8.1.4">
+        <img src="img/signs/8_2_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.2.1 Зона действия" alt="8.2.1">
+    </p>
+    <p>
+        <img src="img/signs/8_2_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.2.2 Зона действия" alt="8.2.2">
+        <img src="img/signs/8_2_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.2.3 Зона действия" alt="8.2.3">
+        <img src="img/signs/8_2_4.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.2.4 Зона действия" alt="8.2.4">
+        <img src="img/signs/8_2_5.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.2.5 Зона действия" alt="8.2.5">
+        <img src="img/signs/8_2_6.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.2.6 Зона действия" alt="8.2.6">
+    </p>
+    <p>
+        <img src="img/signs/8_3_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.3.1 Направления действия" alt="8.3.1">
+        <img src="img/signs/8_3_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.3.2 Направления действия" alt="8.3.2">
+        <img src="img/signs/8_3_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.3.3 Направления действия" alt="8.3.3">
+        <img src="img/signs/8_4_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.1 Вид транспортного средства" alt="8.4.1">
+        <img src="img/signs/8_4_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.2 Вид транспортного средства" alt="8.4.2">
+    </p>
+    <p>
+        <img src="img/signs/8_4_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.3 Вид транспортного средства" alt="8.4.3">
+        <img src="img/signs/8_4_4.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.4 Вид транспортного средства" alt="8.4.4">
+        <img src="img/signs/8_4_5.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.5 Вид транспортного средства" alt="8.4.5">
+        <img src="img/signs/8_4_6.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.6 Вид транспортного средства" alt="8.4.6">
+        <img src="img/signs/8_4_7.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.7 Вид транспортного средства" alt="8.4.7">
+    </p>
+    <p>
+        <img src="img/signs/8_4_8.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.4.8 Вид транспортного средства" alt="8.4.8">
+        <img src="img/signs/8_5_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.5.1 Субботние, воскресные и праздничные дни" alt="8.5.1">
+        <img src="img/signs/8_5_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.5.2 Рабочие дни" alt="8.5.2">
+        <img src="img/signs/8_5_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.5.3 Дни недели" alt="8.5.3">
+        <img src="img/signs/8_5_4.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.5.4 Время действия" alt="8.5.4">
+    </p>
+    <p>
+        <img src="img/signs/8_5_5.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.5.5 Время действия" alt="8.5.5">
+        <img src="img/signs/8_5_6.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.5.6 Время действия" alt="8.5.6">
+        <img src="img/signs/8_5_7.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.5.7 Время действия" alt="8.5.7">
+        <img src="img/signs/8_6_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.1 Способ постановки транспортного средства на стоянку" alt="8.6.1">
+        <img src="img/signs/8_6_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.2 Способ постановки транспортного средства на стоянку" alt="8.6.2">
+    </p>
+    <p>
+        <img src="img/signs/8_6_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.3 Способ постановки транспортного средства на стоянку" alt="8.6.3">
+        <img src="img/signs/8_6_4.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.4 Способ постановки транспортного средства на стоянку" alt="8.6.4">
+        <img src="img/signs/8_6_5.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.5 Способ постановки транспортного средства на стоянку" alt="8.6.5">
+        <img src="img/signs/8_6_6.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.6 Способ постановки транспортного средства на стоянку" alt="8.6.6">
+        <img src="img/signs/8_6_7.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.7 Способ постановки транспортного средства на стоянку" alt="8.6.7">
+    </p>
+    <p>
+        <img src="img/signs/8_6_8.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.8 Способ постановки транспортного средства на стоянку" alt="8.6.8">
+        <img src="img/signs/8_6_9.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.6.9 Способ постановки транспортного средства на стоянку" alt="8.6.9">
+        <img src="img/signs/8_7.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.7 Стоянка с неработающим двигателем" alt="8.7">
+        <img src="img/signs/8_8.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.8 Платные услуги" alt="8.8">
+        <img src="img/signs/8_9.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.9 Ограничение продолжительности стоянки" alt="8.9">
+    </p>
+    <p>
+        <img src="img/signs/8_10.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.10 Место для осмотра автомобилей" alt="8.10">
+        <img src="img/signs/8_11.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.11 Ограничение разрешенной максимальной массы" alt="8.11">
+        <img src="img/signs/8_12.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.12 Опасная обочина" alt="8.12">
+        <img src="img/signs/8_13.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.13 Направление главной дороги" alt="8.13">
+        <img src="img/signs/8_14.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.14 Полоса движения" alt="8.14">
+    </p>
+    <p>
+        <img src="img/signs/8_15.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.15 Слепые пешеходы" alt="8.15">
+        <img src="img/signs/8_16.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.16 Влажное покрытие" alt="8.16">
+        <img src="img/signs/8_17.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.17 Инвалиды" alt="8.17">
+        <img src="img/signs/8_18.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.18 Кроме инвалидов" alt="8.18">
+        <img src="img/signs/8_19.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.19 Класс опасного груза" alt="8.19">
+    </p>
+    <p>
+        <img src="img/signs/8_20_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.20.1 Тип тележки транспортного средства" alt="8.20.1">
+        <img src="img/signs/8_20_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.20.2 Тип тележки транспортного средства" alt="8.20.2">
+        <img src="img/signs/8_21_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.21.1 Вид маршрутного транспортного средства" alt="8.21.1">
+        <img src="img/signs/8_21_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.21.2 Вид маршрутного транспортного средства" alt="8.21.2">
+        <img src="img/signs/8_21_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.21.3 Вид маршрутного транспортного средства" alt="8.21.3">
+    </p>
+    <p>
+        <img src="img/signs/8_22_1.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.22.1 Препятствие" alt="8.22.1">
+        <img src="img/signs/8_22_2.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.22.2 Препятствие" alt="8.22.2">
+        <img src="img/signs/8_22_3.gif" class="tooltip" data-hint="<b>Знаки дополнительной информации</b><br>8.22.3 Препятствие" alt="8.22.3">
+    </p>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+    
+    <script>
+        $(function () {
+            $(document).tooltip({
+                items: "img",
+                content: function () {
+                    var $element = $(this);
+                    if ($element.is("img")) {
+                        return $element.data('hint');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
